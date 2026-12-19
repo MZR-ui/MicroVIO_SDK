@@ -1,0 +1,17 @@
+# MicoVIO SDK 运行配置 —— 与 docs_ai/3_parameters/micovio-sdk-参数.md 保持一致（单一事实源）。
+
+# 端口："auto" = 扫描自动发现（按 scan_patterns 逐口探测签名）；也可填显式路径（如 /dev/ttyUSB1）跳过扫描
+port: "auto"
+baudrate: 921600
+
+# auto 模式下的扫描参数
+scan_patterns: ["ttyUSB", "ttyACM", "ttyTHS"]  # /dev 下候选节点名前缀
+probe_ms: 300       # 每个候选端口探测时长（ms）
+rescan_interval: 2.0  # 未发现时重扫间隔（s）
+
+frame_id: "odom"
+child_frame_id: "base_link"
+range_frame_id: "range_link"
+
+publish_rate: 0  # 0 = 透传（模块发多快发多快）；>0 = 节流到该 Hz
+watchdog_timeout: 1.0

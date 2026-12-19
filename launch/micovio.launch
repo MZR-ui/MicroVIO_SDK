@@ -1,0 +1,7 @@
+<launch>
+  <!-- 话题在私有命名空间 ~ 下：/micovio_node/odom、/micovio_node/range、/micovio_node/status。
+       需要全局话题时在此 <remap>。 -->
+  <node pkg="micovio_sdk" type="micovio_node" name="micovio_node" output="screen">
+    <rosparam file="$(find micovio_sdk)/config/micovio.yaml" command="load"/>
+  </node>
+</launch>

@@ -1,0 +1,4 @@
+<launch>
+  <!-- 仅启动 RViz（可视化）。MicoVIO 节点请用 micovio.launch 单独启动。 -->
+  <node pkg="rviz" type="rviz" name="rviz" args="-d $(find micovio_sdk)/rviz/micovio.rviz" output="screen"/>
+</launch>
